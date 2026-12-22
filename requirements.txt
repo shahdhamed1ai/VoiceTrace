@@ -1,0 +1,10 @@
+streamlit>=1.40.0
+numpy
+pandas
+torch
+transformers
+huggingface_hub
+librosa
+soundfile
+scipy
+matplotlib
